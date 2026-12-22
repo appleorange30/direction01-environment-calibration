@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or derived data, please cite the accompanying manuscript and the source datasets."
+title: "Environmental context imposes a steep calibration boundary on multi-class motor-imagery decoding"
+type: software
+authors:
+  - family-names: Yang
+    given-names: Xiaoyu
+    orcid: "https://orcid.org/0009-0002-4145-6429"
+  - family-names: Li
+    given-names: Xiangzhu
+    orcid: "https://orcid.org/0009-0002-4157-6201"
+  - family-names: Li
+    given-names: Li
+    orcid: "https://orcid.org/0009-0007-3082-8406"
+  - family-names: Zhang
+    given-names: Li
+    orcid: "https://orcid.org/0000-0003-3385-1373"
+version: 1.0.0
+date-released: 2026-12-22
+keywords:
+  - motor imagery
+  - brain-computer interface
+  - electroencephalography
+  - cross-environment generalization
+  - Riemannian geometry
+  - calibration
